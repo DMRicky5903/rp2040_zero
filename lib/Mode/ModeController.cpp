@@ -1,7 +1,7 @@
 #include "ModeController.h"
 
 void ModeController::begin() {
-    currentMode = Mode::Standby;
+    currentMode = Mode::Interactive;
     previousPressed = false;
     longPressHandled = false;
     pressedStartTime = 0;

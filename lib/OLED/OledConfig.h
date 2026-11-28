@@ -13,44 +13,26 @@
 // -------------------------
 #define STANDBY_UPDATE_INTERVAL_MS 500
 #define EYE_UPDATE_INTERVAL_MS 120
-#define EXPRESSION_INTERVAL_MS 4000
+
+// -------------------------
+// Eye animation
+// -------------------------
 #define BLINK_INTERVAL_MS 3000
 #define BLINK_DURATION_MS 180
 
-//#include <Arduino.h>
-// #include <SensorData.h>
-// #include <OledDisplay.h>
-// #include <PicoTime.h>
+// -------------------------
+// Transition
+// -------------------------
+#define TRANSITION_DURATION_MS 1000
 
-// uint8_t displayMode = 0;
+// -------------------------
+// User-set state duration
+// -------------------------
+#define USER_STATE_DURATION_MS 5000
 
-// void setup() {
-//     Serial.begin(115200);
+// -------------------------
+// Auto expression
+// -------------------------
+#define AUTO_EXPRESSION_MIN_MS 5000
+#define AUTO_EXPRESSION_MAX_MS 15000
 
-//     Time.begin(2026, 10, 6, 2, 14, 30, 0);
-
-//     Sensors::begin();
-//     OledDisplay::begin();
-// }
-
-// void loop() {
-//     SensorData sensorData;
-
-//     Sensors::readAll(sensorData);
-
-//     OledDisplay::setEnvironmentData(
-//         Time.getHHMM(),
-//         sensorData.temperature,
-//         sensorData.humidity,
-//         sensorData.bmePressure,
-//         sensorData.lux
-//     );
-
-//     OledDisplay::setMode(0);
-//     OledDisplay::update();
-
-//     // 之後可改變 displayMode：
-//     // 0 = Standby
-//     // 1 = Interactive
-//     // 2 = Explore
-// }

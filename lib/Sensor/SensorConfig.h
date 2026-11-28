@@ -11,8 +11,8 @@ namespace SensorsConfig {
 #define SDA_PIN 4
 #define SCL_PIN 5
 
-#define KY037_ANALOG_PIN A0
-#define PRESSURE_PIN A1
+#define KY037_ANALOG_PIN A0 // 26
+#define PRESSURE_PIN A1 // 27
 
 #define ULTRASONIC_TRIG_PIN 10
 #define ULTRASONIC_ECHO_PIN 11

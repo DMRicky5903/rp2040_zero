@@ -56,3 +56,4 @@ namespace Sensors {
     void begin();
     void readAll(SensorData& data);
 }
+
